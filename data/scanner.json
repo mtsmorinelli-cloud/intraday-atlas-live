@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:05:53.696474+00:00",
+  "generated_at": "2026-12-04T23:11:07.328416+00:00",
   "engine": "Intraday Atlas experimentell v0.6",
   "live_execution": false,
   "experimental_signals_enabled": true,
@@ -18,12 +18,12 @@
       "m15": "RANGE",
       "pbd": "D (Proxy)",
       "hvr": "n.v.",
-      "score": 1,
+      "score": 0,
       "news": "UNGEPRÜFT",
       "status": "NO TRADE",
       "reason": "Regelkonfluenz nicht ausreichend oder Daten/Session ungeeignet",
-      "price": 1.084481,
-      "asof": "2026-12-04T15:45:00+00:00",
+      "price": 1.082954,
+      "asof": "2026-12-04T22:15:00+00:00",
       "hvr_detail": {
         "state": "n.v.",
         "direction": null,
@@ -32,7 +32,7 @@
       "news_reason": "Kein aktueller verifizierter News-Kalender",
       "session": false,
       "sweep_m15": false,
-      "displacement": true,
+      "displacement": false,
       "experimental_candidate": false,
       "score_components": {
         "HTF": false,
@@ -40,22 +40,22 @@
         "Sweep": false,
         "HVR": false,
         "Session": false,
-        "Displacement": true
+        "Displacement": false
       }
     },
     {
       "market": "USDJPY#",
       "reference": "JPY=X",
       "bias": "UNKLAR",
-      "m15": "RANGE",
+      "m15": "LONG",
       "pbd": "D (Proxy)",
       "hvr": "n.v.",
-      "score": 1,
+      "score": null,
       "news": "UNGEPRÜFT",
       "status": "NO TRADE",
       "reason": "Regelkonfluenz nicht ausreichend oder Daten/Session ungeeignet",
-      "price": 160.505005,
-      "asof": "2026-12-04T15:45:00+00:00",
+      "price": 160.705994,
+      "asof": "2026-12-04T21:45:00+00:00",
       "hvr_detail": {
         "state": "n.v.",
         "direction": null,
@@ -64,7 +64,7 @@
       "news_reason": "Kein aktueller verifizierter News-Kalender",
       "session": false,
       "sweep_m15": false,
-      "displacement": true,
+      "displacement": false,
       "experimental_candidate": false,
       "score_components": {
         "HTF": false,
@@ -72,7 +72,7 @@
         "Sweep": false,
         "HVR": false,
         "Session": false,
-        "Displacement": true
+        "Displacement": false
       }
     },
     {
@@ -95,12 +95,12 @@
       "m15": "RANGE",
       "pbd": "D (Proxy)",
       "hvr": "ZONE",
-      "score": 0,
+      "score": null,
       "news": "UNGEPRÜFT",
       "status": "NO TRADE",
       "reason": "Regelkonfluenz nicht ausreichend oder Daten/Session ungeeignet",
-      "price": 27013.5,
-      "asof": "2026-12-04T10:45:00-05:00",
+      "price": 26925.0,
+      "asof": "2026-12-04T16:45:00-05:00",
       "hvr_detail": {
         "state": "ZONE",
         "direction": null,
@@ -144,8 +144,8 @@
       "news": "UNGEPRÜFT",
       "status": "NO TRADE",
       "reason": "Regelkonfluenz nicht ausreichend oder Daten/Session ungeeignet",
-      "price": 208.647003,
-      "asof": "2026-12-04T15:45:00+00:00",
+      "price": 208.705994,
+      "asof": "2026-12-04T22:15:00+00:00",
       "hvr_detail": {
         "state": "n.v.",
         "direction": null,
@@ -181,16 +181,16 @@
     {
       "market": "AUDUSD#",
       "reference": "AUDUSD=X",
-      "bias": "SHORT",
+      "bias": "UNKLAR",
       "m15": "RANGE",
       "pbd": "D (Proxy)",
       "hvr": "n.v.",
-      "score": 1,
+      "score": 0,
       "news": "UNGEPRÜFT",
       "status": "NO TRADE",
       "reason": "Regelkonfluenz nicht ausreichend oder Daten/Session ungeeignet",
-      "price": 0.659544,
-      "asof": "2026-12-04T15:45:00+00:00",
+      "price": 0.658588,
+      "asof": "2026-12-04T22:15:00+00:00",
       "hvr_detail": {
         "state": "n.v.",
         "direction": null,
@@ -202,7 +202,7 @@
       "displacement": false,
       "experimental_candidate": false,
       "score_components": {
-        "HTF": true,
+        "HTF": false,
         "M15": false,
         "Sweep": false,
         "HVR": false,
@@ -214,15 +214,15 @@
       "market": "USDCHF#",
       "reference": "CHF=X",
       "bias": "UNKLAR",
-      "m15": "RANGE",
+      "m15": "LONG",
       "pbd": "D (Proxy)",
       "hvr": "n.v.",
-      "score": 0,
+      "score": null,
       "news": "UNGEPRÜFT",
       "status": "NO TRADE",
       "reason": "Regelkonfluenz nicht ausreichend oder Daten/Session ungeeignet",
-      "price": 0.85063,
-      "asof": "2026-12-04T15:45:00+00:00",
+      "price": 0.8522,
+      "asof": "2026-12-04T21:45:00+00:00",
       "hvr_detail": {
         "state": "n.v.",
         "direction": null,
@@ -231,7 +231,7 @@
       "news_reason": "Kein aktueller verifizierter News-Kalender",
       "session": false,
       "sweep_m15": false,
-      "displacement": false,
+      "displacement": true,
       "experimental_candidate": false,
       "score_components": {
         "HTF": false,
@@ -239,7 +239,7 @@
         "Sweep": false,
         "HVR": false,
         "Session": false,
-        "Displacement": false
+        "Displacement": true
       }
     },
     {
@@ -249,12 +249,12 @@
       "m15": "RANGE",
       "pbd": "D (Proxy)",
       "hvr": "ZONE",
-      "score": 0,
+      "score": null,
       "news": "UNGEPRÜFT",
       "status": "NO TRADE",
       "reason": "Regelkonfluenz nicht ausreichend oder Daten/Session ungeeignet",
-      "price": 51234.0,
-      "asof": "2026-12-04T10:45:00-05:00",
+      "price": 50794.0,
+      "asof": "2026-12-04T16:45:00-05:00",
       "hvr_detail": {
         "state": "ZONE",
         "direction": null,
@@ -262,13 +262,13 @@
       },
       "news_reason": "Kein aktueller verifizierter News-Kalender",
       "session": false,
-      "sweep_m15": false,
+      "sweep_m15": true,
       "displacement": false,
       "experimental_candidate": false,
       "score_components": {
         "HTF": false,
         "M15": false,
-        "Sweep": false,
+        "Sweep": true,
         "HVR": false,
         "Session": false,
         "Displacement": false
