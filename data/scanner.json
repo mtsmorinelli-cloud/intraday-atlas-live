@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:38:38.252957+00:00",
+  "generated_at": "2026-12-25T20:56:17.103817+00:00",
   "engine": "Intraday Atlas experimentell v0.6",
   "live_execution": false,
   "experimental_signals_enabled": true,
@@ -30,7 +30,7 @@
         "reason": "Fehlendes oder null Volumen"
       },
       "news_reason": "Kein aktueller verifizierter News-Kalender",
-      "session": true,
+      "session": false,
       "sweep_m15": false,
       "displacement": false,
       "experimental_candidate": false,
@@ -39,7 +39,7 @@
         "M15": false,
         "Sweep": false,
         "HVR": false,
-        "Session": true,
+        "Session": false,
         "Displacement": false
       }
     },
@@ -62,7 +62,7 @@
         "reason": "Fehlendes oder null Volumen"
       },
       "news_reason": "Kein aktueller verifizierter News-Kalender",
-      "session": true,
+      "session": false,
       "sweep_m15": false,
       "displacement": true,
       "experimental_candidate": false,
@@ -71,7 +71,7 @@
         "M15": false,
         "Sweep": false,
         "HVR": false,
-        "Session": true,
+        "Session": false,
         "Displacement": true
       }
     },
@@ -107,7 +107,7 @@
         "reason": "Kein neues Hold/Flip-Ereignis auf letzter Kerze"
       },
       "news_reason": "Kein aktueller verifizierter News-Kalender",
-      "session": true,
+      "session": false,
       "sweep_m15": true,
       "displacement": false,
       "experimental_candidate": false,
@@ -116,7 +116,7 @@
         "M15": false,
         "Sweep": true,
         "HVR": false,
-        "Session": true,
+        "Session": false,
         "Displacement": false
       }
     },
@@ -152,7 +152,7 @@
         "reason": "Fehlendes oder null Volumen"
       },
       "news_reason": "Kein aktueller verifizierter News-Kalender",
-      "session": true,
+      "session": false,
       "sweep_m15": false,
       "displacement": false,
       "experimental_candidate": false,
@@ -161,7 +161,7 @@
         "M15": false,
         "Sweep": false,
         "HVR": false,
-        "Session": true,
+        "Session": false,
         "Displacement": false
       }
     },
@@ -185,19 +185,19 @@
       "m15": "RANGE",
       "pbd": "n.v.",
       "hvr": "n.v.",
-      "score": 1,
+      "score": 0,
       "news": "UNGEPRÜFT",
-      "status": "WATCH",
+      "status": "NO TRADE",
       "reason": "Regelkonfluenz nicht ausreichend oder Daten/Session ungeeignet",
       "price": 0.652571,
-      "asof": "2026-12-25T15:15:00+00:00",
+      "asof": "2026-12-25T20:30:00+00:00",
       "hvr_detail": {
         "state": "n.v.",
         "direction": null,
         "reason": "Fehlendes oder null Volumen"
       },
       "news_reason": "Kein aktueller verifizierter News-Kalender",
-      "session": true,
+      "session": false,
       "sweep_m15": false,
       "displacement": false,
       "experimental_candidate": false,
@@ -206,7 +206,7 @@
         "M15": false,
         "Sweep": false,
         "HVR": false,
-        "Session": true,
+        "Session": false,
         "Displacement": false
       }
     },
@@ -229,7 +229,7 @@
         "reason": "Fehlendes oder null Volumen"
       },
       "news_reason": "Kein aktueller verifizierter News-Kalender",
-      "session": true,
+      "session": false,
       "sweep_m15": false,
       "displacement": true,
       "experimental_candidate": false,
@@ -238,7 +238,7 @@
         "M15": true,
         "Sweep": false,
         "HVR": false,
-        "Session": true,
+        "Session": false,
         "Displacement": true
       }
     },
@@ -261,7 +261,7 @@
         "reason": "Kein neues Hold/Flip-Ereignis auf letzter Kerze"
       },
       "news_reason": "Kein aktueller verifizierter News-Kalender",
-      "session": true,
+      "session": false,
       "sweep_m15": false,
       "displacement": false,
       "experimental_candidate": false,
@@ -270,7 +270,7 @@
         "M15": true,
         "Sweep": false,
         "HVR": false,
-        "Session": true,
+        "Session": false,
         "Displacement": false
       }
     }
