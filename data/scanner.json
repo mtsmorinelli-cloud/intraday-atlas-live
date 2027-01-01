@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:01:08.758834+00:00",
+  "generated_at": "2027-01-01T22:09:50.921941+00:00",
   "engine": "Intraday Atlas experimentell v0.6",
   "live_execution": false,
   "experimental_signals_enabled": true,
@@ -55,7 +55,7 @@
       "status": "NO TRADE",
       "reason": "Regelkonfluenz nicht ausreichend oder Daten/Session ungeeignet",
       "price": 162.550003,
-      "asof": "2027-01-01T15:45:00+00:00",
+      "asof": "2027-01-01T21:45:00+00:00",
       "hvr_detail": {
         "state": "n.v.",
         "direction": null,
@@ -145,7 +145,7 @@
       "status": "NO TRADE",
       "reason": "Regelkonfluenz nicht ausreichend oder Daten/Session ungeeignet",
       "price": 206.304993,
-      "asof": "2027-01-01T15:30:00+00:00",
+      "asof": "2027-01-01T21:30:00+00:00",
       "hvr_detail": {
         "state": "n.v.",
         "direction": null,
@@ -190,7 +190,7 @@
       "status": "NO TRADE",
       "reason": "Regelkonfluenz nicht ausreichend oder Daten/Session ungeeignet",
       "price": 0.647752,
-      "asof": "2027-01-01T15:15:00+00:00",
+      "asof": "2027-01-01T21:45:00+00:00",
       "hvr_detail": {
         "state": "n.v.",
         "direction": null,
